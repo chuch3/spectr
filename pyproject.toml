@@ -1,0 +1,20 @@
+[project]
+name = "signal-r"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "chuch3", email = "polychch3@gmail.com" }
+]
+requires-python = ">=3.11.12"
+dependencies = [
+    "scipy>=1.17.1",
+    "torch>=2.15.0",
+]
+
+[project.scripts]
+signal-r = "signal_r:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"

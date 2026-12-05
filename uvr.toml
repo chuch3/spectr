@@ -1,0 +1,12 @@
+[project]
+name = "signal-R"
+
+[dependencies]
+dplyr = "*"
+tidyr = "*"
+"data.table" = "*"
+psych = "*"
+signal = "*"
+caTools = "*"
+patchwork = "*"
+gsignal = "*"
