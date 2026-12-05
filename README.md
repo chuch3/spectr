@@ -1,9 +1,12 @@
+<div align="center">
+
 # spectr 
 
 ![logo](img/tempura.png) 
 
 This project analyzes the ESP-Fi HAR dataset using amplitude CSI from ESP32 packets. It covers raw packet parsing, signal quality checks, preprocessing, trial-level feature extraction, and spectral analysis for seven human activities.
 
+</div>
 
 ## Dataset
 
